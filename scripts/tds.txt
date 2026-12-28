@@ -1,0 +1,215 @@
+1|Milk, whole|27|0|0|0|0|Dairy
+2|Milk, reduced fat|27|0|0|0.063|0|Dairy
+3|Milk, chocolate, reduced fat|27|0.31|2.6|1.0|0|Dairy
+4|Milk, skim|27|0|0|0|0|Dairy
+10|Cheese, American, processed|3|8.2|2.8|2.1|0|Dairy
+12|Cheese, cheddar|27|0|0|0|0|Dairy
+39|Pork and beans, canned|3|0|3.1|0|0|Beans and nuts
+47|Peanut butter, creamy|3|8.0|52|5.6|0|Beans and nuts
+48|Peanuts, dry roasted, salted|3|3.3|41|0|0|Beans and nuts
+50|Rice, white, enriched, cooked|27|45|6.5|0|0.052|Grains
+51|Oatmeal, plain, quick, cooked|3|1.7|2.2|0|0|Grains
+58|Bread, white, enriched|27|5.1|27|2.3|0|Grains
+60|Cornbread, homemade|3|3.2|10|6.4|3.3|Grains
+62|Bread, whole wheat|27|10|30|3.9|0|Grains
+63|Tortilla, flour|27|4.6|26|1.0|0.13|Grains
+66|Crackers, saltine|3|3.5|28|1.4|0|Grains
+67|Chips, tortilla|3|1.0|2.0|0|0|Snacks and sweets
+69|Noodles, egg, enriched|3|0|22|3.6|0|Grains
+71|Cereal, corn flakes|3|0|1.3|1.5|0|Grains
+74|Cereal, bran with raisins|3|18|38|7.1|0|Grains
+75|Cereal, crisped rice|3|170|22|1.5|2.4|Grains
+77|Cereal, oat ring|3|29|20|3.6|0|Grains
+78|Apple, red, with peel, raw|27|1.9|0|0|0|Fruit
+79|Orange, raw|27|0.37|0.044|0|0|Fruit
+80|Banana, raw|27|0.12|0|0|0|Fruit
+99|Juice, apple, bottled|3|2.6|0|1.4|0|Drinks
+100|Juice, grapefruit, bottled|3|0|0|0|0|Drinks
+108|Collards, fresh or frozen|27|1.4|27|1.1|0.39|Vegetables
+109|Lettuce, iceberg|27|0|34|0|0|Vegetables
+113|Broccoli, fresh or frozen|27|0|16|0|0|Vegetables
+114|Celery, raw|27|0.76|38|0|0|Vegetables
+115|Asparagus, fresh or frozen|27|2.7|17|0.32|0|Vegetables
+116|Cauliflower, boiled|27|0|12|0|0|Vegetables
+117|Tomato, raw|27|0|3.5|0|0|Vegetables
+121|Green beans, fresh or frozen, boiled|27|0.24|0.71|0.15|0|Vegetables
+122|Green beans, canned|3|0|0|0|0|Vegetables
+123|Cucumber, peeled, raw|27|13|1.3|0|0|Vegetables
+125|Pepper, bell, green, raw|27|0|8.9|0|0|Vegetables
+126|Squash, winter, boiled|27|2.0|2.1|0|0|Vegetables
+128|Onion, mature, raw|27|3.9|7.6|0.27|0|Vegetables
+130|Mushrooms, canned|1|6.7|1.8|0|1.4|Vegetables
+136|Potato, peeled, boiled|27|0.32|25|0|0|Vegetables
+137|Potato, with peel, baked|27|4.3|43|2.3|0|Vegetables
+138|Chips, potato|3|1.3|130|2.1|0|Snacks and sweets
+145|Chili con carne with beans, canned|3|3.9|6.3|2.2|0|Meals
+146|Macaroni and cheese, from boxed mix|3|0|11|0|0|Meals
+152|Chicken potpie, frozen|3|0|6.6|0|0|Meals
+155|Soup, chicken noodle, canned|3|0|2.6|0|0|Meals
+156|Soup, tomato, canned|3|0|8.5|0|0|Meals
+161|Pickles, dill|3|0|1.1|4.6|0|Condiments and oils
+162|Margarine, salted|3|0|0|0|0|Condiments and oils
+164|Butter, salted|3|0|0|0|0|Dairy
+166|Mayonnaise|3|0|0|0|0|Condiments and oils
+167|Cream, half and half|27|0|0|0|0|Dairy
+168|Cream substitute, non-dairy, liquid|3|0|0|0|0|Dairy
+169|Sugar, white, granulated|3|0|0|0|0|Condiments and oils
+170|Syrup, pancake|3|0|0|0|0|Condiments and oils
+172|Honey|3|0|0|0|0|Condiments and oils
+173|Ketchup, tomato|3|0|21|0|0|Condiments and oils
+178|Cake, chocolate with icing|27|3.6|18|8.9|0.45|Snacks and sweets
+183|Cookies, chocolate chip|3|3.4|48|7.6|0.57|Snacks and sweets
+184|Cookies, sandwich, with creme filling|3|5.6|18|13|0.53|Snacks and sweets
+185|Pie, apple|3|0|11|0|0|Snacks and sweets
+186|Pie, pumpkin|3|1.0|7.7|5.3|0|Snacks and sweets
+187|Candy bar, milk chocolate, plain|3|2.1|20|7.9|0.57|Snacks and sweets
+190|Gelatin dessert, strawberry|3|1.4|0|0|0|Snacks and sweets
+191|Cola, regular|3|0|0|0|0|Drinks
+193|Fruit drink, from powder|3|0|0|0|0|Drinks
+194|Cola, diet|3|0|0|0|0|Drinks
+197|Tea, brewed from tea bag|3|0|0|0|0|Drinks
+198|Beer|3|2.1|0|0|0|Drinks
+200|Whiskey or scotch|3|0|0|0|0|Drinks
+205|Baby food, beef and broth|8|0|0|0|0|Baby food
+211|Baby food, vegetables and beef|3|10|3.9|0|0|Baby food
+212|Baby food, vegetables and chicken|3|9.7|2.2|0|0|Baby food
+214|Baby food, chicken noodle dinner|8|7.5|13|0|0|Baby food
+215|Baby food, pasta, tomato and beef|8|0|11|0|0|Baby food
+216|Baby food, turkey and rice|8|5.7|3.9|8.7|0|Baby food
+218|Baby food, carrots|14|0.50|20|7.3|0|Baby food
+219|Baby food, green beans|8|0|1.7|0|0|Baby food
+220|Baby food, mixed vegetables|8|0.39|16|4.7|0|Baby food
+221|Baby food, sweet potatoes|8|1.4|4.2|21|0|Baby food
+223|Baby food, peas|8|0|0|0|0|Baby food
+225|Baby food, applesauce|8|0|0|0|0|Baby food
+226|Baby food, peaches|22|4.8|2.5|0|0|Baby food
+227|Baby food, pears|8|2.9|1.6|0|0|Baby food
+230|Baby food, juice, apple|8|3.5|0|1.2|0|Baby food
+235|Yogurt, lowfat, fruit-flavored|3|0|0|0|0|Dairy
+236|Cheese, Swiss|27|0|0|0|0|Dairy
+237|Cream cheese|3|0|0|0|0|Dairy
+239|Luncheon meat, ham|3|4.0|3.2|0|0|Meat and seafood
+240|Chicken breast, oven-roasted|27|1.1|0.37|0.27|0|Meat and seafood
+241|Chicken nuggets, fast food|27|0.56|5.7|0.16|0|Fast food
+244|Shrimp, pre-cooked|27|358|5.7|4.9|7.2|Meat and seafood
+249|Bagel|27|7.1|24|1.0|0|Grains
+250|English muffin|27|5.1|29|0.79|0.037|Grains
+251|Graham crackers|3|0|43|2.5|0|Grains
+252|Butter-type crackers|3|7.6|36|2.4|0|Grains
+256|Pineapple juice, canned|3|0.37|0|5.8|0|Drinks
+257|Grape juice, bottled|3|7.0|1.5|5.0|0|Drinks
+258|French fries, fast food|27|4.0|58|0.56|0|Fast food
+263|Brussels sprouts|27|1.1|10|0|0|Vegetables
+264|Mushrooms, raw|27|15|3.3|0|1.8|Vegetables
+265|Eggplant|6|2.7|11|0|0|Vegetables
+268|Mixed vegetables, frozen|3|0|5.1|0|0|Vegetables
+286|Ice cream, vanilla|27|0|0|0|0|Dairy
+288|Popsicle|3|0|0|2.1|0|Snacks and sweets
+290|Doughnut, cake-type|3|3.3|11|1.4|0|Snacks and sweets
+291|Brownie|3|2.3|21|6.7|0|Snacks and sweets
+292|Cookies, sugar|3|0|16|0|0|Snacks and sweets
+293|Candy, hard|3|13|0|0|0|Snacks and sweets
+294|Pretzels, hard, salted|3|3.7|36|1.4|0|Snacks and sweets
+295|Syrup, chocolate-flavored|3|4.1|13|9.2|0.57|Condiments and oils
+296|Jelly, grape|3|13|0|0|0|Condiments and oils
+298|Mustard, yellow|3|0|35|5.8|0|Condiments and oils
+299|Olives, black, pitted|3|1.0|0|0|0|Condiments and oils
+300|Sour cream|3|0|0|0|0|Dairy
+305|Coffee, brewed|3|0|0|0|0|Drinks
+307|Fruit drink, 5 to 25% juice|3|0.37|0|0|0|Drinks
+313|Baby food, bananas|8|0|0|0|0|Baby food
+317|Baby food, teething biscuits|8|24|22|18|0|Baby food
+318|Salmon, baked|27|376|1.6|0|21|Meat and seafood
+320|Baby food, squash|8|0|1.1|0|0|Baby food
+323|Baby food, oatmeal cereal|1|0|2.1|0|0|Baby food
+324|Baby food, rice cereal|13|23|2.0|0|0.15|Baby food
+328|Baby food, turkey and broth|8|0|0|0|0|Baby food
+332|Cottage cheese, reduced fat|3|0|0|0|0|Dairy
+334|Beef steak, oven-roasted|27|5.6|0|0|0|Meat and seafood
+336|Chicken breast, fried, fast food|27|0.61|3.8|0.29|0|Fast food
+337|Chicken thigh, oven-roasted|27|0.51|0.21|0|0|Meat and seafood
+338|Chicken leg, fried, fast food|27|0.24|4.2|0.16|0|Fast food
+339|Catfish, pan-cooked|27|25|0.18|0|8.5|Meat and seafood
+340|Tuna, canned in water|3|1200|25|0|230|Meat and seafood
+341|Beans, refried, canned|3|0|1.9|0|0.80|Beans and nuts
+343|Sunflower seeds, roasted|3|2.2|333|0|0.43|Beans and nuts
+344|Pancakes, frozen|3|1.4|13|0|0|Grains
+345|Toaster pastry|3|0|13|0|0|Snacks and sweets
+347|Spaghetti, boiled|3|0|28|0|0|Grains
+350|Fruit juice blend, 100%|3|0.90|0|0.40|0|Drinks
+351|Cranberry cocktail|3|0|1.0|0|0|Drinks
+352|Orange juice|3|0|0|0|0|Drinks
+356|Carrot, baby, raw|27|5.0|25|0|0|Vegetables
+357|Lettuce, leaf, raw|27|1.7|61|1.9|0|Vegetables
+359|Salsa, tomato, bottled|3|0|20|0|0|Condiments and oils
+367|Soup, ramen, prepared|3|0|8.4|0|0|Meals
+369|Cake, white with icing|27|1.7|4.1|2.6|0|Snacks and sweets
+371|Candy bar, chocolate nougat|3|3.6|16|0|0|Snacks and sweets
+372|Popcorn, microwave|3|0|6.0|2.2|0|Snacks and sweets
+374|Brown gravy, canned|3|0|0.70|0|0|Condiments and oils
+377|Salad dressing, Italian|3|0|0|1.9|0|Condiments and oils
+378|Oil, olive|3|0|0|0|0|Condiments and oils
+379|Oil, vegetable|3|0|0|0|0|Condiments and oils
+380|Water, bottled, mineral or spring|27|0.47|0.0076|0|0|Drinks
+386|Cinnamon roll, iced|27|5.3|14|3.8|0|Snacks and sweets
+387|Cod, baked|27|4915|2.2|0|83|Meat and seafood
+388|Tilapia, baked|27|117|0.056|0|6.7|Meat and seafood
+389|Salami, dry or hard|27|0|0.54|0.18|0|Meat and seafood
+390|Turkey, ground, pan-cooked|27|5.5|0.85|0|0|Meat and seafood
+391|Cheese, Monterey jack|27|0|0|0|0|Dairy
+392|Cheese, mozzarella|27|0|0.23|0|0|Dairy
+393|Ice cream, chocolate|27|0.49|7.3|4.0|0.45|Dairy
+394|Milk shake, vanilla, fast food|27|0|0|0.64|0|Fast food
+396|Pineapple, raw or frozen|27|0.16|1.0|0|0|Fruit
+397|Sweet potato, baked, peeled|27|4.2|5.7|12|0|Vegetables
+398|Blueberries, raw|27|4.8|0.12|0.71|0|Fruit
+399|Biscuits, fast food|27|6.9|19|0.42|0.041|Fast food
+400|Tortilla, corn|27|1.8|1.5|0|0|Grains
+401|Bread, white roll or bun|27|5.7|25|0.91|0|Grains
+402|Rice, brown, cooked|27|64|8.0|0|0.36|Grains
+403|Walnuts, shelled|22|5.8|0.095|0.25|0|Beans and nuts
+404|Pizza, cheese, fast food|27|3.7|21|0.32|0|Fast food
+405|Sauce, barbecue|27|5.0|13|10|0|Condiments and oils
+406|Cabbage, raw|27|0.38|5.5|0|0|Vegetables
+407|Zucchini, boiled|27|0.38|7.1|0.69|0|Vegetables
+408|Spinach, raw|27|5.9|222|6.4|0.11|Vegetables
+409|Yogurt, frozen, vanilla|26|0.13|0|0.15|0|Dairy
+410|Eggplant, baked with peel|21|9.4|12|0|0|Vegetables
+411|Kale, pan-cooked|6|6.9|30|1.8|0.80|Vegetables
+412|Mango, fresh or frozen|6|2.4|2.5|0|0|Fruit
+413|Garlic, raw|6|8.7|21|0|0|Vegetables
+414|Cashews, salted|1|3.5|0|0|0|Beans and nuts
+500|Vodka|3|0|0|1.4|0|Drinks
+501|Wine, red|3|5.5|0|5.3|0|Drinks
+502|Wine, white|3|11|0|13|0|Drinks
+503|Almond beverage|3|2.7|0.97|1.3|0|Drinks
+504|Coconut water|3|0.37|0|0|0|Drinks
+505|Energy drink|3|0|0|0|0|Drinks
+506|Soy beverage|3|2.4|2.8|0.70|0|Drinks
+507|Sports drink|3|0|0|0|0|Drinks
+508|Lemon-lime soda, regular|3|0|0|0|0|Drinks
+509|Meal replacement drink, vanilla|3|0|1.2|0|0|Drinks
+510|Powder, protein|3|4.1|14|6.7|0|Beans and nuts
+511|Fruit snacks|3|0|0|0|0|Snacks and sweets
+512|Cereal, granola|3|16|16|0|0|Grains
+513|Cereal, oat ring, honey|3|21|13|6.4|0|Grains
+514|Cereal, shredded wheat, frosted|3|1.1|40|0|0|Grains
+515|Cereal, whole wheat, cooked|3|0|3.1|2.1|0|Grains
+516|Salad dressing, ranch, low-calorie|3|8.8|1.3|13|0|Condiments and oils
+517|Salad dressing, ranch, regular|3|1.2|3.7|0|0|Condiments and oils
+518|Sauce, soy|3|0|11|0|0|Condiments and oils
+519|Sauce, tomato, canned|3|3.1|21|0|0|Condiments and oils
+520|Sauce, tomato, pasta|3|0|24|0|0|Condiments and oils
+521|Yogurt, lowfat, vanilla|3|0|0|0|0|Dairy
+522|Quinoa, cooked|3|3.3|11|3.7|0|Grains
+523|Granola bar|3|22|8.5|0|0|Snacks and sweets
+524|Juice, lemon|3|0|0|0|0|Drinks
+525|Juice, tomato-vegetable|3|0.43|11|0.53|0|Drinks
+526|Almonds, shelled|3|8.7|15|0|0|Beans and nuts
+527|Beans, black, canned|3|0|5.5|0|0|Beans and nuts
+528|Beans, kidney, canned|3|0|0|0|0|Beans and nuts
+529|Beans, pinto, canned|3|0|0|0|0|Beans and nuts
+530|Beans, white, canned|3|0|2.0|0|0|Beans and nuts
+531|Crackers, cheese|3|3.1|22|4.8|0|Snacks and sweets
+532|Broth, chicken, cartoned|3|0|0|0|0|Meals
+533|Soup, broccoli cheese, canned|3|0|0.83|0|0|Meals

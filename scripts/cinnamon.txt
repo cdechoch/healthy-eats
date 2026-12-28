@@ -1,0 +1,22 @@
+Shahzada|2.03|Sold at Premium Supermarket
+Spice Class|2.04|Sold at Fish World
+Roshni|2.268|Batch 2409191
+Lior Gourmet Spices / Galil|2.18|Lot GAP11304
+Marcum|2.22|Sold at Save-A-Lot. Second sample: 2.14
+Compania Indillor Orientale|2.23|Sold at Eurogrocery
+Jiva Organics|2.29|Sold at Taj Supermarket
+Asli|2.32|Sold at A&Y Global Market
+Supreme Tradition|2.37|Sold at Dollar Tree
+Durra|2.44|Sold in California and Michigan
+Wise Wife|2.49|Second listing: 2.118
+La Frontera|2.66|Sold at Frutas Y Abarrotes Mexico
+Rio Grande|2.82|Second sample: 2.12
+SWAD|2.89|Sold at Patel Brothers
+Devi|2.92|Sold at Apna Bazar
+Venzu Traders|3.00|B.NO. 202102
+ALB Flavor|3.93|Sold at Eurogrocery
+Lucky Foods|4.17|Second sample: 3.00
+Haetae|4.60|Sold nationwide
+El Chilar|7.01|Second sample: 3.75
+Super Brand|7.68|Second sample: 6.60
+BaiLiFeng|10.7|Expires 11.12.2026

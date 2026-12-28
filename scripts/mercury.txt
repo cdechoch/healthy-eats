@@ -1,0 +1,67 @@
+Scallop|0.003|39
+Clam|0.009|15
+Shrimp|0.009|40
+Oyster|0.012|61
+Sardine|0.013|90
+Tilapia|0.013|32
+Salmon, canned|0.014|19
+Anchovies|0.016|15
+Salmon, fresh or frozen|0.022|94
+Catfish|0.024|59
+Squid|0.024|36
+Pollock|0.031|95
+Crawfish|0.033|46
+Shad|0.038|15
+Mackerel, Atlantic|0.050|80
+Mullet|0.050|20
+Whiting|0.051|13
+Haddock|0.055|50
+Flatfish|0.056|71
+Butterfish|0.058|89
+Crab|0.065|93
+Croaker, Atlantic|0.069|90
+Trout, freshwater|0.071|35
+Herring|0.078|27
+Hake|0.079|49
+Jacksmelt|0.081|23
+Mackerel, chub (Pacific)|0.088|30
+Whitefish|0.089|37
+Sheepshead|0.090|8
+Lobster, spiny|0.093|13
+Pickerel|0.095|16
+Lobster, American|0.107|9
+Carp|0.110|14
+Cod|0.111|115
+Perch, ocean|0.121|31
+Tuna, canned light|0.126|545
+Buffalofish|0.137|17
+Skate|0.137|56
+Tilefish (Atlantic)|0.144|32
+Tuna, skipjack, fresh|0.144|3
+Perch, freshwater|0.150|19
+Monkfish|0.161|11
+Lobster, species unknown|0.166|71
+Snapper|0.166|67
+Bass, saltwater, and rockfish|0.167|101
+Mahi mahi|0.178|29
+Mackerel, Spanish (S. Atlantic)|0.182|43
+Scorpionfish|0.233|6
+Weakfish (sea trout)|0.235|46
+Halibut|0.241|101
+Croaker, white (Pacific)|0.287|15
+Tuna, canned albacore|0.350|451
+Bass, Chilean|0.354|74
+Tuna, yellowfin, fresh|0.354|231
+Tuna, albacore, fresh|0.358|43
+Sablefish|0.361|26
+Bluefish|0.368|94
+Tuna, fresh, species unknown|0.410|122
+Grouper|0.448|53
+Mackerel, Spanish (Gulf of Mexico)|0.454|66
+Marlin|0.485|16
+Orange roughy|0.571|81
+Tuna, bigeye, fresh|0.689|21
+Mackerel, king|0.730|213
+Shark|0.979|356
+Swordfish|0.995|636
+Tilefish (Gulf of Mexico)|1.123|60
