@@ -5,6 +5,7 @@ export const SOURCES = {
   cinnamon: { org: 'U.S. Food and Drug Administration', title: 'Public health alert: lead in ground cinnamon, list current as of December 14, 2026', url: 'https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead', kind: 'Government' },
   mercury: { org: 'U.S. Food and Drug Administration', title: 'Mercury levels in commercial fish and shellfish, 1990 to 2012', url: 'https://www.fda.gov/food/environmental-contaminants-food/mercury-levels-commercial-fish-and-shellfish-1990-2012', kind: 'Government' },
   fishadvice: { org: 'FDA and EPA', title: 'Advice about eating fish', url: 'https://www.fda.gov/food/consumers/advice-about-eating-fish', kind: 'Government' },
+  fishtech: { org: 'FDA and EPA', title: 'Technical information behind the fish advice, including the mercury cutoffs', url: 'https://www.fda.gov/food/environmental-contaminants-food/technical-information-development-fdaepa-advice-about-eating-fish-those-who-might-become-or-are', kind: 'Government' },
   cfia: { org: 'Canadian Food Inspection Agency', title: 'Safeguarding with Science: Glyphosate testing in 2015 to 2016', url: 'https://inspection.canada.ca/en/food-safety-industry/food-chemistry-and-microbiology/food-safety-testing-reports-and-journal-articles/executive-summary/glyphosate-testing', kind: 'Government' },
   kolakowski: { org: 'J. Agricultural and Food Chemistry, 2020', title: 'Kolakowski et al., glyphosate residues in 7,955 retail foods', url: 'https://doi.org/10.1021/acs.jafc.9b07819', kind: 'Peer reviewed' },
   hands: { org: 'Frontiers in Nutrition, 2024', title: 'Hands et al., heavy metals in 72 dark chocolate and cocoa products', url: 'https://doi.org/10.3389/fnut.2024.1366231', kind: 'Peer reviewed' },
@@ -27,7 +28,7 @@ export const SOURCES = {
   cmc: { org: 'Gastroenterology, 2022', title: 'Chassaing et al., controlled feeding study of carboxymethylcellulose', url: 'https://doi.org/10.1053/j.gastro.2021.11.006', kind: 'Peer reviewed' },
   sweet: { org: 'BMJ, 2022', title: 'Debras et al., artificial sweeteners and cardiovascular disease', url: 'https://doi.org/10.1136/bmj-2022-071204', kind: 'Peer reviewed' },
   iarc: { org: 'Lancet Oncology, 2023 (IARC)', title: 'Riboli et al., carcinogenicity of aspartame', url: 'https://doi.org/10.1016/S1470-2045(23)00341-8', kind: 'Peer reviewed' },
-  ers: { org: 'USDA Economic Research Service', title: 'Adoption of genetically engineered crops in the United States', url: 'https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states', kind: 'Government' },
+  ers: { org: 'USDA Economic Research Service', title: 'Recent trends in genetically engineered crop adoption', url: 'https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states/recent-trends-in-ge-adoption', kind: 'Government' },
   be: { org: 'USDA Agricultural Marketing Service', title: 'National Bioengineered Food Disclosure Standard', url: 'https://www.ams.usda.gov/rules-regulations/be', kind: 'Government' },
   irl: { org: 'U.S. Food and Drug Administration', title: 'Lead in food, interim reference levels', url: 'https://www.fda.gov/food/environmental-contaminants-food/lead-food-and-foodwares', kind: 'Government' },
 } as const;

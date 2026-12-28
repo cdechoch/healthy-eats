@@ -32,7 +32,7 @@ export const FINDINGS: Finding[] = [
     id: 'mercury-fish', title: 'Mercury in fish', count: `${mercury.length} species ranked`, sub: 'Average mercury in fish and shellfish sold in the U.S., ranked from lowest to highest.',
     when: '1990 to 2012 data', scene: 'fish', unit: 'ppm mercury', colors: 'Green is 0.15 ppm or less, amber is up to 0.46, and red is above it. These are the cutoffs FDA and EPA use to sort fish into best choices, good choices and choices to avoid.',
     body: ['Pregnant people and young children benefit most from choosing fish near the top of this list.', 'Fish is still worth eating. FDA and EPA advise most adults to eat at least 8 ounces of seafood a week, picked from lower-mercury kinds.'],
-    rows: asc(mercury.map((m) => ({ name: m.name, note: `${m.n} samples`, value: m.ppm, badge: m.ppm < 0.1 ? m.ppm.toFixed(3).slice(1) : m.ppm.toFixed(2), band: (m.ppm <= 0.15 ? 'good' : m.ppm <= 0.46 ? 'mid' : 'bad') as Band }))), sources: ['mercury', 'fishadvice'],
+    rows: asc(mercury.map((m) => ({ name: m.name, note: `${m.n} samples`, value: m.ppm, badge: m.ppm < 0.1 ? m.ppm.toFixed(3).slice(1) : m.ppm.toFixed(2), band: (m.ppm <= 0.15 ? 'good' : m.ppm <= 0.46 ? 'mid' : 'bad') as Band }))), sources: ['mercury', 'fishtech', 'fishadvice'],
   },
   {
     id: 'glyphosate-foods', title: 'Glyphosate in everyday foods', count: '3,188 samples, 8 food groups', sub: 'Canada\'s food agency tested what is on store shelves for weedkiller residue. Ranked by how often any was found.',
